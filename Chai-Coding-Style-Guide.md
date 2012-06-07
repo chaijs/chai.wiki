@@ -82,6 +82,8 @@ cb(null, [ 'rock', 'classical', 'jazz' ]);
 
 ## Function Declarations
 
+### Spacing
+
 Function declarations always have spaces before and after the param declarations.
 
 ```js
@@ -89,6 +91,23 @@ function doSomething (err, cb) {
   // ...
 }
 ```
+
+### Naming
+
+Inline async callback function do not require names, but `return`ed functions do.
+
+```js
+ee.on('event', function (args) {
+  // ...
+});
+
+function middleware (spec) {
+  return function handleMiddleware (req, res) {
+    // ...
+  };
+}
+```
+
 
 ## Documentation
 
