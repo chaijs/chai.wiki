@@ -1,3 +1,5 @@
+These "style guidelines" are used to keep the Chai codebase clean and consistent. 
+
 ## Basics
 
 - Spaces as Tabs using width of 2 spaces
@@ -23,7 +25,7 @@ var hello = require('hello')
   , universe = require('universe');
 ```
 
-Finally, file wide declarations should be grouped by the context of their origin. For example, first are external dependancies, following by inter-module dependancies, and lastly file constants. Comment blocks should accompany each group when doing file wide declarations.
+Finally, file wide declarations should be grouped by the context of their origin. For example, first are external dependancies, following by inter-module dependancies, and lastly file constants. Comment blocks should accompany each group when doing file wide declarations. Contants should be all upper case.
 
 ```js
 /*!
@@ -44,12 +46,12 @@ var ping = require('../helpers/ping')
  * Module Constants
  */
 
-var VOLUME = 'loud'
-  , GENRES = [
+var GENRES = [
         'rock'
       , 'classical'
       , 'jazz'
-    ];
+    ]
+  , VOLUME = 'loud';
 ```
 
 ## Objects and Arrays
