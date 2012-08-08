@@ -6,4 +6,4 @@ Please use Github Gist's for your `helper.js` code. Also, include a `README.md` 
 
 ## Helpers
 
-- Is process is running by pid : [gist](https://gist.github.com/3088389) ~ @logicalparadox
+- Is process running by pid : [gist](https://gist.github.com/3088389) ~ @logicalparadox
