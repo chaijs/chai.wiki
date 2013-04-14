@@ -25,7 +25,7 @@ var hello = require('hello')
   , universe = require('universe');
 ```
 
-Finally, file wide declarations should be grouped by the context of their origin. For example, first are external dependancies, following by inter-module dependancies, and lastly file constants. Comment blocks should accompany each group when doing file wide declarations. Contants should be all upper case.
+Finally, file wide declarations should be grouped by the context of their origin. For example, first are external dependancies, following by inter-module dependancies, and lastly file constants. Comment blocks should accompany each group when doing file wide declarations. Constants should be all upper case.
 
 ```js
 /*!
