@@ -138,23 +138,19 @@ Constructor headers are an H3 whereas prototype methods and property headers are
 
 Headers are not required for functions or methods that are intended to be private (not exported for documentation).
 
-```js
-/**
- * #### .doSomething([param,] cb)
- *
-```
+    /**
+     * #### .doSomething([param,] cb)
+     *
 
 ### Code Samples
 
 Code samples are expected to be parsed using GitHub Flavored Markdown. Code samples are not required but advised if clarification is needed. Furthermore, should not be included for private API functions/methods.
 
-```js
- * ```js
- * something.doSomething('universe', function (err, result) {
- *   // ...
- * });
- * ```
-```
+     * ```js
+     * something.doSomething('universe', function (err, result) {
+     *   // ...
+     * });
+     * ```
 
 ### Params
 
