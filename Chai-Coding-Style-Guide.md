@@ -1,6 +1,6 @@
 These "style guidelines" are used to keep the Chai codebase clean and consistent. 
 
-> Recent updates are different from Chai's current codebase. As Chai is rewritten approaching it's
+> Recent updates are different from Chai's current codebase. As Chai is rewritten approaching its
 > next major release these styles will be applied. 
 
 ## Basics
