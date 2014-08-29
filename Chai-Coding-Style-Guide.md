@@ -69,7 +69,7 @@ var VOLUME = 'loud';
 
 ## Objects and Arrays
 
-Objects and Arrays will follow the comma-first declaration style.
+Objects and Arrays are simple.
 
 ```js
 var obj = {
