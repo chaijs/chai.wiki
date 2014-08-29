@@ -8,7 +8,7 @@ These "style guidelines" are used to keep the Chai codebase clean and consistent
 - Spaces as Tabs using width of 2 spaces
 - Use semicolons
 - Max line-length of 80 characters.
-- Functions that are constructors are capitalized. Private functions or prototype methods are camel-case.
+- Functions that are constructors are capitalized. Private functions or prototype methods are camelCase.
 
 ## Variable Declarations
 
@@ -73,18 +73,18 @@ Objects and Arrays will follow the comma-first declaration style.
 
 ```js
 var obj = {
-    hello: 'universe'
-  , ping: 'pong'
-  , genres: [
-        'rock'
-      , 'classical'
-      , 'jazz'
-    ]
-  , volume: {
-        loud: 10
-      , medium: 5
-      , soft: 2
-    }
+  hello: 'universe', 
+  ping: 'pong',
+  genres: [
+    'rock',
+    'classical',
+    'jazz'
+  ],
+  volume: {
+    loud: 10,
+    medium: 5,
+    soft: 2
+  }
 };
 ```
 
