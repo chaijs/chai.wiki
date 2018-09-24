@@ -130,7 +130,7 @@ function middleware(spec) {
 
 ## Documentation
 
-Inline documentation blocks are required for all top level function, methods or property definitions. They closely resemble jsdocs format. As these are parsed as markdown there should be a header, a description, and optional code samples and bulleted list of options. Furthermore, there should be an empty line before and after each comment block.
+Inline documentation blocks are required for all top level functions, methods or property definitions. They closely resemble JSDoc's format. As these are parsed as markdown there should be a header, a description, and optional code samples and bulleted list of options. Furthermore, there should be an empty line before and after each comment block.
 
 ### Headers
 
